@@ -1,0 +1,16 @@
+[package]
+name = "rust_yolo_cam"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0"
+ndarray = "0.17"
+opencv = { version = "0.102", default-features = false, features = [
+    "clang-runtime",
+    "dnn",
+    "highgui",
+    "imgproc",
+    "videoio",
+] }
+ort = "2.0.0-rc.15"
